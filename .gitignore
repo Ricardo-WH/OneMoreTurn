@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Compiled applications, tests and local packages
+[Bb]in/
+[Oo]bj/
+out/
+*.exe
+*.exe.config
+*.pdb
+*.zip
+*.log
+TestResults/
